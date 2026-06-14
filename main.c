@@ -1,9 +1,8 @@
 #include <stdio.h>
-#include <stdbool.h>
+#include <windows.h>
 
-
-
-int main() {
-   
+int main(){
+    
     return 0;
+
 }
